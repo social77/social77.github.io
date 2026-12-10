@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Content Calendar | Vayudoot Holidays</title>
+<meta name="description" content="Proposed monthly content calendar for four Phuket hotels.">
+<link rel="stylesheet" href="style.css">
+<script defer src="data.js"></script><script defer src="captions.js"></script><script defer src="calendar.js"></script>
+</head>
+<body><a class="skip" href="#calendar">Skip to calendar</a>
+<main class="shell">
+<header class="hero"><div class="kicker">ELITE SUITES PORTFOLIO</div><h1>Content calendar</h1><p>Four properties, one publishing schedule.</p><div class="hero-meta"><span>PROPOSED SCHEDULE</span><span>PHUKET TIME · ICT</span></div></header>
+<section class="control panel" aria-label="Calendar controls">
+<div class="toolbar">
+<div class="month-nav"><button id="prev" aria-label="Previous month">‹</button><h2 id="month"></h2><button id="next" aria-label="Next month">›</button></div>
+<div class="mode" aria-label="Calendar layout"><button id="grid" aria-pressed="true">Month</button><button id="list" aria-pressed="false">Agenda</button></div>
+</div>
+<div id="filters" class="filters" aria-label="Filter by property"></div>
+<div class="search-row"><label for="search">Search</label><input id="search" type="search" placeholder="Post title, hotel or objective" autocomplete="off"></div>
+<div class="summary"><p id="count" role="status"></p><span class="tag">Select a post for details</span></div>
+<div class="legend" aria-label="Calendar key"><span><span class="approved-label">Approved</span> Cleared by the property</span><span class="legend-pause">Publishing pause</span></div>
+</section>
+<section id="calendar" aria-label="Content calendar"></section>
+<p class="foot">Dates and times are proposed publishing slots, not event dates or booking availability.</p>
+</main>
+<dialog id="lightbox" aria-label="Artwork preview"><form method="dialog"><button class="close" aria-label="Close artwork">×</button></form><img id="lightbox-img" alt=""></dialog>
+<dialog id="detail" aria-labelledby="post-title"><form method="dialog"><button class="close" aria-label="Close post details">×</button></form><p id="post-hotel" class="kicker"></p><h2 id="post-title"></h2><p id="post-date" class="muted"></p><div class="detail-meta"><span id="post-format"></span><span id="post-objective"></span></div><p id="post-note"></p><div id="post-gallery" class="gallery" aria-label="Artwork previews"></div><div id="post-captions" aria-label="Platform captions"></div></dialog>
+<noscript><p class="shell">JavaScript is required to display the calendar.</p></noscript>
+</body></html>
